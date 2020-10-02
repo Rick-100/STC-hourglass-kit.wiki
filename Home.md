@@ -7,4 +7,14 @@ There are 2 Intel hex files. The HG_eep2_bin.hex is the firmware. The page_336b.
 
 [My P5 JS Led Editor](https://editor.p5js.org/Rick100/full/TwRcbPRmD)
 
+![](https://github.com/Rick-100/silver-goggles/blob/main/Images/LED%20EDIT%20screenshot%202020-10-01%20211112.png)
+
+## Programming Circuit
+
+![](https://github.com/Rick-100/silver-goggles/blob/main/Images/Schematic_HG.png)
+
+## Kit Schematic
+
+![](https://github.com/Rick-100/silver-goggles/blob/main/Images/Hourglass%20Shaped%20LED%20Flashing%20Light%20Circuit.jpg)
+
 
