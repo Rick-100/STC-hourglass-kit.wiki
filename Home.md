@@ -28,7 +28,7 @@ It's an RAR file and I used 7Zip to unzip it. It unzips to a single  exe file th
 
 The led pattern editor is written in P5 JS. This is kind of like Javascript with training wheels that uses some libraries to make things simplier. I started out writing the program in Visual Basic 6 of all things. I was familiar with VB6 and it produces exe files. Then I ran across some youtube videos about P5 JS. Since most people don't like downloading exe files and P5 JS runs in the browser, I thought it might be more comfortable for other people to use and it wouldn't be limited to windows users. This is my first Javascript program and I'm sure it shows. The program has some basic editing features. You can generate the Intel hex files that the STC-ISP programming software can read. It doesn't have a save function but you can copy the hex file text in the text window and then paste it into an empty txt file. The led editor can read the file you just created so you can save and load your work. If you load a file with the append checkbox checked the file will be tacked on to the pages you have already created. The insert button inserts one empty page at the current position. The delete button deletes the current page. There is a slider for quickly navigating through the pages and the < and > buttons do one page at a time. The Play button lets you cycle through the pages to see what the animation looks like. The second slider is the speed of animation.
 
-[My P5 JS Led Editor](https://editor.p5js.org/Rick100/full/TwRcbPRmD)
+[My P5 JS Led Editor](https://rick-100.github.io/STC-Hourglass-Led-Editor-P5-JS/)
 
 ![](https://github.com/Rick-100/silver-goggles/blob/main/Images/LED%20EDIT%20screenshot%202020-10-01%20211112.png)
 
